@@ -12,3 +12,5 @@ An end-to-end MIS & Sales Performance Dashboard built in Microsoft Power BI to t
 
 ### 1. Executive Overview
 ![Executive Overview](Page-1.png)
+![Product & Store Performance](Page-2.png)
+![Customer & Delivery Logistics](Page-3.png)
